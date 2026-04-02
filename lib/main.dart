@@ -25,7 +25,7 @@ class ProfilePage extends StatelessWidget {
     final Biodata data = Biodata.getBiodata();
 
     return Scaffold(
-      backgroundColor: const Color(0xFFF3F3F3), // biar lebih enak dilihat
+      backgroundColor: const Color(0xFFF3F3F3), 
       appBar: AppBar(
         title: const Text("Profile Pribadi"),
         centerTitle: true,
@@ -38,12 +38,11 @@ class ProfilePage extends StatelessWidget {
             borderRadius: BorderRadius.circular(20),
           ),
           child: Container(
-            width: 340, // 🔥 diperbesar
+            width: 340, 
             padding: const EdgeInsets.all(25),
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                // 🔥 Foto lebih besar
                 CircleAvatar(
                   radius: 85,
                   backgroundImage: AssetImage(data.foto),
@@ -51,7 +50,6 @@ class ProfilePage extends StatelessWidget {
 
                 const SizedBox(height: 20),
 
-                // 🔥 Nama lebih besar
                 Text(
                   data.nama,
                   textAlign: TextAlign.center,
